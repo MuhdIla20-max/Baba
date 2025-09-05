@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Travel Agency</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #0d6efd;
+            color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #ffc107;
+            color: black;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e0a800;
+        }
+
+        /* Destinations */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #f9f9f9;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+        }
+
+        /* Contact */
+        .contact {
+            background: #f1f1f1;
+            padding: 40px;
+        }
+
+        .contact form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input,
+        .contact textarea {
+            margin-bottom: 15px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .contact button {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            padding: 12px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #084298;
+        }
+
+        /* Footer */
+        footer {
+            background: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Dream Travel</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h2>Explore The World With Us</h2>
+        <p>Your adventure begins here – discover, travel, and enjoy.</p>
+        <a href="#destinations" class="btn">Discover Destinations</a>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Paris">
+                <h3>Paris</h3>
+                <p>The city of love, fashion, and timeless beauty.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Maldives">
+                <h3>Maldives</h3>
+                <p>White sandy beaches, crystal clear water, and paradise vibes.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Tokyo">
+                <h3>Tokyo</h3>
+                <p>A vibrant city blending tradition with futuristic innovation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Flight Booking</h3>
+                <p>Best deals on international and domestic flights.</p>
+            </div>
+            <div class="card">
+                <h3>Hotel Reservations</h3>
+                <p>Luxury and affordable stays around the world.</p>
+            </div>
+            <div class="card">
+                <h3>Tour Packages</h3>
+                <p>Custom-made packages for couples, families, and groups.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Dream Travel Agency | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
